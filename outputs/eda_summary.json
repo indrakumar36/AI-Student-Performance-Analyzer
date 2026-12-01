@@ -1,0 +1,63 @@
+{
+  "total_students": 300,
+  "average_cgpa": 7.24,
+  "median_cgpa": 7.21,
+  "average_attendance": 73.81,
+  "average_study_hours": 18.92,
+  "average_performance_score": 70.16,
+  "min_performance_score": 40.9,
+  "max_performance_score": 96.06,
+  "category_counts": {
+    "Low": 5,
+    "Average": 146,
+    "Good": 127,
+    "Excellent": 22
+  },
+  "category_percentages": {
+    "Low": 1.67,
+    "Average": 48.67,
+    "Good": 42.33,
+    "Excellent": 7.33
+  },
+  "category_averages": {
+    "Low": {
+      "cgpa": 4.85,
+      "attendance": 58.9,
+      "study_hours": 8.46,
+      "performance_score": 43.24,
+      "projects_completed": 2.2
+    },
+    "Average": {
+      "cgpa": 6.61,
+      "attendance": 67.69,
+      "study_hours": 16.1,
+      "performance_score": 62.98,
+      "projects_completed": 3.63
+    },
+    "Good": {
+      "cgpa": 7.75,
+      "attendance": 78.98,
+      "study_hours": 21.16,
+      "performance_score": 76.16,
+      "projects_completed": 4.49
+    },
+    "Excellent": {
+      "cgpa": 9.04,
+      "attendance": 88.03,
+      "study_hours": 27.16,
+      "performance_score": 89.33,
+      "projects_completed": 5.45
+    }
+  },
+  "correlations_with_performance": {
+    "cgpa": 0.869,
+    "previous_gpa": 0.786,
+    "attendance": 0.767,
+    "study_hours": 0.761,
+    "projects_completed": 0.548,
+    "certifications": 0.494,
+    "internship_encoded": 0.362,
+    "age": 0.117,
+    "year_of_study_encoded": 0.114
+  }
+}

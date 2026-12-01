@@ -1,0 +1,28 @@
+Section,Field,Value
+Metadata,Company,Data Alcott Systems
+Metadata,Task ID,AI-SS-010
+Metadata,Student Code,DAS015038
+Metadata,Generated At,2026-12-01 07:54:13
+Student Profile,student_id,DEMO-001
+Student Profile,age,20
+Student Profile,year_of_study,2nd Year
+Student Profile,cgpa,6.1
+Student Profile,attendance,71.0
+Student Profile,study_hours,10.5
+Student Profile,previous_gpa,6.4
+Student Profile,internship_experience,No
+Student Profile,projects_completed,1
+Student Profile,certifications,0
+ML Prediction,Predicted Category,Average
+ML Prediction,Confidence (%),94.16
+Class Probability,Low (%),5.12
+Class Probability,Average (%),94.16
+Class Probability,Good (%),0.72
+Class Probability,Excellent (%),0.0
+Clustering,Assigned Cluster,Cluster 0: Needs Academic Support
+Recommendation 1 [Medium],CGPA Enhancement,CGPA (6.10/10) shows moderate standing with room to reach 8.0+. | Action: Identify 1-2 lower-scoring courses and form a peer study group for regular concept reviews and assignment feedback.
+Recommendation 2 [High],Attendance Compliance,"Attendance (71.0%) is below the standard 75% threshold. | Action: Commit to attending all upcoming lectures and labs for the next 4 weeks, and set daily calendar reminders to avoid unexcused absences."
+Recommendation 3 [High],Study Routine,"Weekly self-study (10.5 hrs/wk) is below the recommended 12+ hrs/wk. | Action: Adopt a structured daily 2-hour focused study block (Pomodoro 50/10) outside class hours, adding up to at least 14-16 hours per week."
+Recommendation 4 [High],Hands-On Projects,"Only 1 project(s) completed, limiting practical portfolio strength. | Action: Build 2 end-to-end mini projects this semester (hosted on GitHub with documentation) to bridge classroom concepts with industry skills."
+Recommendation 5 [Medium],Career & Internship Readiness,Profile currently lacks internship experience and industry certifications. | Action: Complete one verified domain certification and apply to summer/virtual internships via the Data Alcott Systems placement support portal.
+Recommendation 6 [Medium],Performance Acceleration,Overall performance category is 'Average'. | Action: Target incremental gains (+0.5 CGPA and +5% attendance) over the next term to transition firmly into the 'Good' performance tier.

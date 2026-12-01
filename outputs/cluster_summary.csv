@@ -1,0 +1,4 @@
+cluster_id,cluster_label,student_count,avg_cgpa,avg_attendance,avg_study_hours,avg_projects,avg_performance_score
+0,Cluster 0: Needs Academic Support,87,6.16,64.53,14.05,3.14,59.51
+1,Cluster 1: Steady Performers,141,7.25,74.11,19.23,4.21,70.39
+2,Cluster 2: High Achievers,72,8.53,84.44,24.22,5.07,82.59
